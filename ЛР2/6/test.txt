@@ -1,0 +1,8 @@
+1 John Smith CS-101 5 4 5 4 5
+2 Maria Garcia MATH-202 4 4 3 5 4
+3 Alex Johnson CS-101 3 4 5 4 3
+4 Anna Brown PHYS-301 5 A 5 5 5
+5 David Wilson CS-101 4 3 4 3 B
+5 David Wilsonn CS-101 4 3 4 3 B
+
+
